@@ -1,0 +1,134 @@
+table {
+    border-collapse: separate;
+    /* allows spacing between cells */
+    border-spacing: 10px;
+    /* space between cells */
+    width: 100%;
+    border: 2px solid beige;
+    border-radius: 20px;
+}
+
+h1 {
+    text-align: center;
+    vertical-align: middle;
+    font-weight: 100;
+    /* was 'font: 100' */
+    font-family: cursive;
+    border-radius: 20px;
+    border: 2px solid white;
+}
+
+th {
+    font-family: cursive;
+    padding: 10px;
+    border-radius: 12px;
+    border: 2px solid;
+    text-align: center;
+    vertical-align: middle;
+    color: aquamarine;
+    box-shadow: 2px 2px 6px solid grey;
+    word-wrap: break-word;
+}
+
+td {
+    font-family: cursive;
+    padding: 10px;
+    border-radius: 12px;
+    border: 2px solid;
+    text-align: center;
+    vertical-align: middle;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+    word-wrap: break-word;
+}
+
+.lunch {
+    text-align: center;
+    font-weight: bold;
+    background-color: #ffe6b3;
+    color: black;
+    border: 2px solid rgba(167, 68, 19, 0.928);
+    /* makes LUNCH text visible */
+}
+
+.sw {
+    background-color: red;
+}
+
+.os {
+    background-color: brown;
+}
+
+body {
+    background-color: black;
+    color: aliceblue;
+}
+
+.os {
+    background-color: blue;
+}
+
+.daatut {
+    background-color: rgb(139, 39, 139);
+}
+
+.daa {
+    background-color: green;
+}
+
+.hm {
+    background-color: turquoise;
+    color: black;
+}
+
+.toc {
+    background-color: blueviolet;
+}
+
+.nft {
+    background-color: rgb(122, 185, 233);
+}
+
+.nftlab {
+    background-color: greenyellow;
+    color: darkgreen;
+}
+
+.cn {
+    background-color: cadetblue;
+}
+
+.table {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    /* smooth scroll on mobile */
+}
+
+
+/* Responsive text size */
+
+@media (max-width: 768px) {
+    td,
+    th {
+        padding: 6px;
+        font-size: 12px;
+    }
+    h1 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    td,
+    th {
+        padding: 4px;
+        font-size: 10px;
+    }
+    h1 {
+        font-size: 18px;
+    }
+}
+
+.IWPlab {
+    background-color: aquamarine;
+    color: black;
+}
